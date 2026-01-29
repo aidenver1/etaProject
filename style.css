@@ -1,0 +1,88 @@
+* {
+    background-color: black;
+    color: seashell;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul {
+    list-style-type: none;
+    display: inline-flex;
+    text-decoration: underline;
+    gap: 20px;
+    text-align: right;
+    float: right;
+}
+
+.header {
+    border-bottom: 2px solid seashell;
+    font-size: 22px;
+}
+
+.mission {
+    text-align: center;
+    position: relative;
+}
+
+.mission h2 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 1200px;
+    height: 100px;
+    opacity: 1;
+}
+
+.mission h4 {
+    position: absolute;
+    top: 52%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 1200px;
+}
+
+.mission image {
+    justify-content: center;
+    height: 700px;
+    width: 1200px;
+}
+
+.teaofmonth {
+    text-align: center;
+    position: relative;
+}
+
+.tea-item {
+    display: inline-block;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid seashell;
+}
+
+.tea-image {
+    height: 200px;
+    width: 300px;
+}
+
+.location-item {
+    display: inline-block;
+    justify-content: space-between;
+    margin: 20px;
+    padding: 20px;
+    width: 300px;
+}
+
+.location-container {
+    background-image: url('/Users/aidenwells/Tea/Pictures/Image Locations Background.webp');
+    height: 500px;
+}
+
+.contact {
+    text-align: center;
+    padding: 20px;
+    height: 200px;
+}
+
+footer {
+    text-align: left;
+}
